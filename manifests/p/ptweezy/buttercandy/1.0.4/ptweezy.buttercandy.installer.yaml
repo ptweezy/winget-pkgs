@@ -1,0 +1,24 @@
+# Created using wingetcreate 1.28.1.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: ptweezy.buttercandy
+PackageVersion: 1.0.4
+InstallerType: portable
+Commands:
+- buttercandy
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ptweezy/buttercandy/releases/download/1.0.4/buttercandy-windows-amd64.exe
+  InstallerSha256: D27EF555D88CE3A6BD8F7275B8F2B9804B7358A2BAD7198B0816DB644222E036
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+- Architecture: arm64
+  InstallerUrl: https://github.com/ptweezy/buttercandy/releases/download/1.0.4/buttercandy-windows-arm64.exe
+  InstallerSha256: 02F5554C6C1182008E258D8851B3DC72EB6F7E8D7B72EA380A2B2CFD6699A75F
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+ManifestType: installer
+ManifestVersion: 1.12.0
+ReleaseDate: 2026-12-12
